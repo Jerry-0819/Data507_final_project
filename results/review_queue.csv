@@ -1,0 +1,241 @@
+test_row,text,category,card_payment_fee_charged,pending_card_payment,declined_card_payment,pending_transfer,failed_transfer,declined_transfer,prediction,gap,tie_draw,error
+12,im not sure what this charge is for,card_payment_fee_charged,2,1,1,1,2,0,card_payment_fee_charged,0,0.003660207813238281,False
+102,Why was the transfer declined?,declined_transfer,1,0,1,1,1,1,card_payment_fee_charged,0,0.007897043887267863,True
+206,Why was I not able to complete a transfer?,failed_transfer,3,0,2,0,3,0,card_payment_fee_charged,0,0.013906967752895794,True
+176,How long does a transfer stay pending?,pending_transfer,1,2,0,2,1,0,pending_card_payment,0,0.03426920901675623,True
+92,Why did I get a transfer declined?,declined_transfer,2,0,2,0,1,2,card_payment_fee_charged,0,0.04238802082119886,True
+97,Trouble transferring transaction contact for help,declined_transfer,1,0,0,1,1,0,card_payment_fee_charged,0,0.046730763691594235,True
+191,How long can I expect a transfer to pend for?,pending_transfer,3,0,0,2,3,0,card_payment_fee_charged,0,0.05048286317823669,True
+188,How long does a transfer take to be confirmed?,pending_transfer,1,1,0,3,3,0,pending_transfer,0,0.07121600760454416,False
+68,Why would I have a pending payment?,pending_card_payment,2,2,1,1,0,1,card_payment_fee_charged,0,0.0945458646505054,True
+86,"How can I fix my card, it got declined twice.",declined_transfer,1,1,2,1,1,2,declined_card_payment,0,0.10854541484616731,True
+74,How long does it take to authorise a payment?,pending_card_payment,1,3,0,3,1,0,pending_card_payment,0,0.11318824996682597,False
+184,When will the transfer be completed?,pending_transfer,1,1,0,2,2,0,pending_transfer,0,0.1325793269625829,False
+177,How long do transfer pend for?,pending_transfer,1,0,0,2,2,0,pending_transfer,0,0.15501910170999222,False
+220,What are your policies for card transfers?,failed_transfer,1,0,1,0,2,2,failed_transfer,0,0.1827284228127638,False
+40,"My card payment is still on hold, why is it so?",pending_card_payment,1,3,3,2,0,0,pending_card_payment,0,0.19675409837202174,False
+18,What is the fee on my card payment?,card_payment_fee_charged,2,2,2,1,1,0,card_payment_fee_charged,0,0.2612843402744235,False
+58,Why is there a pending transaction on my card?,pending_card_payment,3,2,3,1,0,0,card_payment_fee_charged,0,0.265513873246802,True
+238,Can you provide a reason as to why my transfer did not work?,failed_transfer,1,1,5,0,5,0,declined_card_payment,0,0.2720909941170597,True
+15,Why did I have to pay more when I do it with my card?,card_payment_fee_charged,4,1,4,1,2,1,card_payment_fee_charged,0,0.3155877979676385,False
+96,Why was I unable to do a transfer?,declined_transfer,3,0,1,0,3,1,card_payment_fee_charged,0,0.34302123875137935,True
+236,Why didn't my transfer go through?,failed_transfer,0,1,3,0,3,0,declined_card_payment,0,0.3573538597701734,True
+33,Why do you charge for payments? Why aren't your charges clearly laid out in the agreement?,card_payment_fee_charged,4,0,2,2,4,0,card_payment_fee_charged,0,0.42246882220166115,False
+120,My credit card was declined.,declined_card_payment,2,0,2,0,0,1,card_payment_fee_charged,0,0.43612715777410904,True
+175,"I transferred money yesterday, but it still isn't available?",pending_transfer,1,1,0,2,2,2,pending_transfer,0,0.5386746407344172,False
+117,Are there any restrictions causing my transfer to be declined?,declined_transfer,1,0,1,0,3,3,failed_transfer,0,0.5703195079914251,True
+196,I am still waiting for a money transfer to show,pending_transfer,4,0,0,4,2,0,card_payment_fee_charged,0,0.5819084525463928,True
+216,My transfer will not go through.,failed_transfer,0,1,2,1,2,0,declined_card_payment,0,0.5850023467807057,True
+170,How can I speed up a transfer?  Mine is pending.,pending_transfer,2,2,0,2,2,0,card_payment_fee_charged,0,0.5852395589527395,True
+179,When will the transfer go through?,pending_transfer,1,1,0,2,2,0,pending_transfer,0,0.6059975374988118,False
+186,"I would like to know why my payment is still pending, can you help?",pending_transfer,1,4,3,1,4,1,pending_card_payment,0,0.6358775058686332,True
+158,How do you fix  my card payment?,declined_card_payment,0,1,2,1,2,0,declined_card_payment,0,0.6412477836134768,False
+156,Card payment declined?,declined_card_payment,0,1,1,0,0,1,pending_card_payment,0,0.6809010177944529,True
+105,My transfer was declined,declined_transfer,1,0,1,0,1,1,card_payment_fee_charged,0,0.7222957179863639,True
+70,Why are my payments showing pending?,pending_card_payment,1,2,2,0,0,1,pending_card_payment,0,0.738421625939908,False
+113,"Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.",declined_transfer,1,3,3,4,4,4,pending_transfer,0,0.740096347503462,True
+190,"Why does my transfer say ""pending""?",pending_transfer,0,2,2,0,1,0,pending_card_payment,0,0.7600137692407221,True
+198,I am confused as to why my transfer could still be pending.,pending_transfer,2,2,3,1,3,0,declined_card_payment,0,0.7651874956687542,True
+49,When will my card payment be done pending?,pending_card_payment,1,2,2,1,1,0,pending_card_payment,0,0.7763402190465711,False
+194,Why is a money transfer not showing?,pending_transfer,1,2,2,1,1,0,pending_card_payment,0,0.7992036211500088,True
+110,My transfer has been declined and I know it should have went through.,declined_transfer,1,4,4,1,2,1,pending_card_payment,0,0.829345346684485,True
+87,Why did a transfer get declined?,declined_transfer,1,0,2,0,1,2,declined_card_payment,0,0.8664781948632215,True
+145,"My card payment didn't work, can you help?",declined_card_payment,0,1,4,0,4,0,declined_card_payment,0,0.8691840274348317,False
+142,Why is my debit card being declined when I have money?,declined_card_payment,3,1,3,2,0,1,card_payment_fee_charged,0,0.8756420039802137,True
+130,Why was a transaction on my card declined?,declined_card_payment,3,0,3,1,0,1,card_payment_fee_charged,0,0.8879343290659932,True
+84,What would make a decline message show up during a transfer?,declined_transfer,1,0,0,2,3,3,failed_transfer,0,0.8955949022405939,True
+88,My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.,declined_transfer,3,2,4,1,5,5,failed_transfer,0,0.9025737275236992,True
+195,The transfer is coming up as pending the payment is due today. Will I be charged a fee?,pending_transfer,4,4,0,3,2,1,card_payment_fee_charged,0,0.9154152546389438,True
+66,"I was double charged, and the second charge is showing as ""pending"". How long will it be before I get my money back once the second charge has been refunded?",pending_card_payment,5,6,2,6,2,1,pending_card_payment,0,0.9270922091986415,False
+185,Pending transfer?,pending_transfer,0,1,0,0,1,0,pending_card_payment,0,0.971583582270155,True
+174,My transfer is still pending and I know the account numbers are correct.  Please help.,pending_transfer,1,2,2,4,4,1,pending_transfer,0,0.9743691883939191,False
+150,Why was my Payment declined,declined_card_payment,1,1,2,0,0,1,declined_card_payment,1,0.001003181214323634,False
+16,I made a card payment and a fee is showing up?,card_payment_fee_charged,3,4,1,1,1,0,pending_card_payment,1,0.026896938353563882,True
+24,So what items  actually come  with  extra  fees,card_payment_fee_charged,3,2,0,1,1,1,card_payment_fee_charged,1,0.04864461202216541,False
+139,Why are you declining my payment? Everything was fine.,declined_card_payment,1,1,3,0,1,2,declined_card_payment,1,0.10328132558126946,False
+211,how come my transfer didn't work,failed_transfer,0,0,3,1,2,1,declined_card_payment,1,0.11105922873080531,True
+167,So the transfer finally worked but now it's been pending for quite a long time. How long do you expect me to wait for it? It's quite urgent,pending_transfer,2,4,0,7,6,1,pending_transfer,1,0.11891342096489732,False
+223,Why couldn't I complete a transfer?,failed_transfer,2,0,2,0,3,0,failed_transfer,1,0.13621823378552567,False
+106,"I tired to move my money, but my transfer was declined.",declined_transfer,2,1,1,1,3,1,failed_transfer,1,0.14587373673406556,True
+100,I could not do a transfer because it was declined,declined_transfer,3,1,2,0,2,2,card_payment_fee_charged,1,0.15656890595412642,True
+168,I had made a transfer but its still pending.,pending_transfer,2,3,1,1,2,0,pending_card_payment,1,0.1613216989330556,True
+53,I bought some stuff this morning but the payment shows as pending,pending_card_payment,1,4,0,3,3,0,pending_card_payment,1,0.17433358029695367,False
+30,Is using my card free?,card_payment_fee_charged,1,1,2,0,0,0,declined_card_payment,1,0.18528503949345587,True
+83,why was my transfer declined,declined_transfer,1,0,2,0,1,1,declined_card_payment,1,0.20478109965085045,True
+214,Why did my transfer fail?,failed_transfer,0,0,3,0,2,0,declined_card_payment,1,0.2142226033228909,True
+124,"My payment has been declined, I thought this issue was fixed!",declined_card_payment,2,2,3,0,2,1,declined_card_payment,1,0.2327975073291656,False
+160,"I did transfer, why is it pending",pending_transfer,1,3,2,0,1,0,pending_card_payment,1,0.23574408295252558,True
+119,"I think my transfer was declined, but why?",declined_transfer,2,0,2,0,3,1,failed_transfer,1,0.2444553130153141,True
+123,I was trying to purchase something at the store today and my card has been declined.  Why has this happened?,declined_card_payment,2,1,6,1,5,4,declined_card_payment,1,0.25982350626029294,False
+225,What is stopping my money from transferring?,failed_transfer,0,2,1,1,1,0,pending_card_payment,1,0.2939903884352094,True
+112,I can't transfer money from my account.,declined_transfer,1,1,1,2,3,0,failed_transfer,1,0.29673874568349423,True
+165,i transfered however its still pending,pending_transfer,1,2,0,1,0,0,pending_card_payment,1,0.30107135629693005,True
+224,My transfer appeared not to work.,failed_transfer,0,0,3,0,2,0,declined_card_payment,1,0.3053652836317482,True
+239,I tried to transfer money and it did not work.,failed_transfer,1,1,3,1,4,0,failed_transfer,1,0.3085109214582634,False
+109,For what reason was my transfer declined?,declined_transfer,2,0,1,0,3,1,failed_transfer,1,0.37615187877579803,True
+42,My card payment is still pending.,pending_card_payment,0,3,2,1,0,0,pending_card_payment,1,0.3881498970140489,False
+55,How long does an item I bought show as pending?,pending_card_payment,2,3,0,4,0,0,pending_transfer,1,0.39757285484278726,True
+13,What is the fee charged with this card payment?,card_payment_fee_charged,3,2,1,1,2,0,card_payment_fee_charged,1,0.4070351245078486,False
+45,Why has my payment not gone through?,pending_card_payment,0,3,4,0,0,0,declined_card_payment,1,0.41249890758929,True
+134,Why doesn't the card payment work,declined_card_payment,0,2,3,1,1,0,declined_card_payment,1,0.4301414484231352,False
+209,My transfer didn't go through.,failed_transfer,0,1,2,0,3,0,failed_transfer,1,0.43702732910641906,False
+213,Why has my transfer failed?,failed_transfer,0,0,3,0,2,0,declined_card_payment,1,0.4388104277321496,True
+132,"My latest payment was declined, I was told everything was back to working order. What happened?",declined_card_payment,2,1,3,0,2,2,declined_card_payment,1,0.4732706852820502,False
+178,Why hasn't my transfer gone through yet?,pending_transfer,0,3,2,1,2,0,pending_card_payment,1,0.47693213604236917,True
+62,How long do card transactions take to clear?,pending_card_payment,1,1,1,3,2,0,pending_transfer,1,0.52422330149556,True
+77,I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.,pending_card_payment,5,7,3,4,8,1,failed_transfer,1,0.556013720830939,True
+180,Please explain why the transfers shows up as pending?,pending_transfer,0,2,2,3,1,1,pending_transfer,1,0.5591479863577324,False
+94,How do I contact customer support about a transfer?,declined_transfer,3,0,0,1,2,0,card_payment_fee_charged,1,0.5823562256606987,True
+172,My transfer is still coming up as pending.,pending_transfer,0,3,1,2,1,0,pending_card_payment,1,0.6467705102371514,True
+197,My transfer hasn't gone through yet.,pending_transfer,0,3,1,1,2,0,pending_card_payment,1,0.6495802833872383,True
+64,How long will this card payment stay pending?,pending_card_payment,0,2,1,3,1,0,pending_transfer,1,0.6527272476290148,True
+215,Why hasn't my transfer been made?,failed_transfer,0,3,2,0,2,0,pending_card_payment,1,0.6587303909926953,True
+128,Can you look at my account ans see why my card was declined,declined_card_payment,2,0,4,1,3,1,declined_card_payment,1,0.6680448646016879,False
+219,Why would a transfer fail?,failed_transfer,1,0,1,0,2,1,failed_transfer,1,0.6736455767432783,False
+59,My card payment is pending.,pending_card_payment,0,3,2,0,0,0,pending_card_payment,1,0.675973603812199,False
+69,Explain what the pending payment means?,pending_card_payment,0,2,1,1,1,0,pending_card_payment,1,0.6766496432386597,False
+126,Why did it decline my payment?,declined_card_payment,0,2,3,0,0,1,declined_card_payment,1,0.696059351587244,False
+202,My transfer didn't work,failed_transfer,0,0,3,0,2,0,declined_card_payment,1,0.7356456420476432,True
+121,The new card that was just sent to me was declined multiple times yesterday when I tried to use it at a restaurant to pay for my dinner.  I am really disappointed  and embarrassed that my card was denied when I tried to use it to pay for my friend's birthday dinner.,declined_card_payment,7,3,8,2,6,2,declined_card_payment,1,0.7406881197630082,False
+127,My card declined,declined_card_payment,0,0,2,0,0,1,declined_card_payment,1,0.7426854295245394,False
+41,Why is my payment pending?,pending_card_payment,0,3,2,0,0,0,pending_card_payment,1,0.7593286473605303,False
+210,I could not get my transfer to happen correctly and was wondering why?,failed_transfer,2,0,4,1,3,2,declined_card_payment,1,0.7765725498604982,True
+43,How do i finalize a card payment,pending_card_payment,2,1,1,1,1,0,card_payment_fee_charged,1,0.7821365651122982,True
+205,My transfer did not go through.,failed_transfer,0,1,3,0,2,0,declined_card_payment,1,0.7842420594863342,True
+159,Why do you keep declining my payment? I tried several times already with this card and it's just not working,declined_card_payment,2,4,7,0,6,2,declined_card_payment,1,0.7859457319619833,False
+192,For how long will my transfer be pending?,pending_transfer,1,1,1,3,2,0,pending_transfer,1,0.8119929969189001,False
+67,"I have waited 15 days, but my payment still hasn't cleared.",pending_card_payment,1,2,1,3,2,0,pending_transfer,1,0.8136038173915635,True
+136,"I have a card payment that was declined, but why?",declined_card_payment,3,2,2,1,1,1,card_payment_fee_charged,1,0.8467097748881469,True
+182,When will my transfer go through?,pending_transfer,1,1,1,1,2,0,failed_transfer,1,0.8598344186348414,True
+104,My transfer got declined.,declined_transfer,0,0,1,0,1,2,declined_transfer,1,0.8624315327780171,False
+151,They declined my card payment.,declined_card_payment,0,1,2,1,0,1,declined_card_payment,1,0.8853359114798282,False
+101,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",declined_transfer,4,3,2,2,1,1,card_payment_fee_charged,1,0.8877862982870212,True
+107,I would like to know why my transfer was declined.,declined_transfer,2,1,3,0,2,2,declined_card_payment,1,0.9004095559235297,True
+99,When I try and to buy something using my card it keeps getting declined.,declined_transfer,3,1,3,0,3,4,declined_transfer,1,0.9073724497518518,False
+169,I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,pending_transfer,4,6,3,2,5,0,pending_card_payment,1,0.9293707268987516,True
+163,I have a pending transfer,pending_transfer,2,1,0,1,1,0,card_payment_fee_charged,1,0.9357392872023094,True
+11,Why are there fees for card usage?,card_payment_fee_charged,3,0,2,0,0,1,card_payment_fee_charged,1,0.9422308861402758,False
+129,"I was out today looking forward to pay with my new card, turns out the payment just kept getting declined. This is really sad, what's going on?",declined_card_payment,5,3,6,2,4,3,declined_card_payment,1,0.9451443660021299,False
+111,Double check your funds may be declined,declined_transfer,0,0,0,2,3,2,failed_transfer,1,0.9475550456461967,True
+22,Paying in card resulted in a fee,card_payment_fee_charged,3,0,2,0,0,0,card_payment_fee_charged,1,0.9518029020801585,False
+93,Why did my my transfer get declined?,declined_transfer,0,0,3,0,1,2,declined_card_payment,1,0.9667079139132881,True
+208,Why did my transfer not go through?,failed_transfer,0,1,4,0,2,0,declined_card_payment,2,0.009655040163196071,True
+103,What is the reason my transfer was declined?,declined_transfer,1,1,1,1,3,1,failed_transfer,2,0.06989887119712868,True
+200,dont understand why transfer failed,failed_transfer,0,0,1,0,3,0,failed_transfer,2,0.07971931481398609,False
+44,Why is my card payment showing as pending?,pending_card_payment,0,5,3,0,0,0,pending_card_payment,2,0.10402256420414502,False
+183,What is the cause that the transfer shows as pending?,pending_transfer,0,4,0,2,2,0,pending_card_payment,2,0.11596188834493182,True
+52,My card payment is showing pending.,pending_card_payment,0,4,2,0,0,0,pending_card_payment,2,0.12426187401458111,False
+231,My transfer did not seem to work.,failed_transfer,0,1,4,0,2,0,declined_card_payment,2,0.14272945277735227,True
+71,"My card is still pending, I've been waiting a while.",pending_card_payment,2,4,2,2,1,0,pending_card_payment,2,0.15034427418931318,False
+7,There is an unauthorized fee.,card_payment_fee_charged,3,1,0,0,0,0,card_payment_fee_charged,2,0.175650174897776,False
+125,My card was declined in a shop,declined_card_payment,2,0,4,0,0,1,declined_card_payment,2,0.18564463507179174,False
+171,How long can an EU transfer take?,pending_transfer,1,0,0,4,2,0,pending_transfer,2,0.21331622539654782,False
+54,I am waiting for a payment to go through.,pending_card_payment,4,2,0,1,2,0,card_payment_fee_charged,2,0.21891435419832506,True
+153,"I finally got my new card and was very excited to use it today. However, my payment kept declining. What is happening?",declined_card_payment,2,3,6,0,4,3,declined_card_payment,2,0.2988920270246125,False
+57,I would like to know why my purchases from this morning are still pending.,pending_card_payment,1,5,3,1,2,2,pending_card_payment,2,0.2990821340023,False
+161,How long for money transfer to show?,pending_transfer,1,0,0,4,2,0,pending_transfer,2,0.36037536282063776,False
+78,I have a pending payment in my account that I paid a while back ago and it still hasnt gone through. Why would it show pending for so long?,pending_card_payment,4,8,3,6,1,1,pending_card_payment,2,0.3817337908253373,False
+164,I am waiting for a pending money transfer to process.,pending_transfer,4,2,0,2,2,0,card_payment_fee_charged,2,0.3890181590115581,True
+76,What does a pending transaction mean?,pending_card_payment,1,3,0,1,1,0,pending_card_payment,2,0.3920190671931002,False
+233,help me with my transfer,failed_transfer,1,0,1,0,3,0,failed_transfer,2,0.39430551251725543,False
+91,"If the transfer details have already but reviewed and confirmed that they are correct, what other reason would cause my transfer to be declined?",declined_transfer,1,2,1,5,7,3,failed_transfer,2,0.4353455193185237,True
+162,Why is my transfer not done yet?,pending_transfer,0,1,3,1,1,0,declined_card_payment,2,0.45353278138483055,True
+204,Tell me why my transfer failed!,failed_transfer,0,0,2,0,4,0,failed_transfer,2,0.4654361395493176,False
+212,"I transferred my funds, why did it not go through?",failed_transfer,1,2,4,0,2,0,declined_card_payment,2,0.49628469424633814,True
+3,"I show another charge on my card from when I used it, why?",card_payment_fee_charged,5,2,3,2,0,0,card_payment_fee_charged,2,0.49774093243041306,False
+35,There is a fee on my account. Why?,card_payment_fee_charged,4,1,2,1,0,0,card_payment_fee_charged,2,0.4980632634567679,False
+149,Do you know why my card payment is declined?,declined_card_payment,0,2,4,0,2,1,declined_card_payment,2,0.5087645355158547,False
+39,They charged me for paying with my card.,card_payment_fee_charged,4,0,2,1,1,0,card_payment_fee_charged,2,0.511763658378606,False
+36,Why do you charge fees on card payments?,card_payment_fee_charged,4,0,2,0,2,0,card_payment_fee_charged,2,0.5261479045455518,False
+6,Why was I charged for card payment?,card_payment_fee_charged,4,1,2,0,0,0,card_payment_fee_charged,2,0.5683464947979576,False
+98,Why could my transfer have been declined?,declined_transfer,0,1,3,1,1,1,declined_card_payment,2,0.6067634308020184,True
+72,How long does it take for a payment to go thru? I made one a few days ago and it has not been cleared yet.,pending_card_payment,3,7,2,5,3,1,pending_card_payment,2,0.6096381698006997,False
+63,what does pending mean?,pending_card_payment,0,3,0,0,1,0,pending_card_payment,2,0.6099604826720825,False
+51,I am seeing pending from the card payment I made.,pending_card_payment,2,4,1,1,0,0,pending_card_payment,2,0.6171727762039582,False
+80,I tried to make a transfer and it was declined. Why?,declined_transfer,3,1,1,0,5,1,failed_transfer,2,0.6251955935794342,True
+79,I have a pending payment from stuff I bought this morning.,pending_card_payment,2,4,0,2,1,0,pending_card_payment,2,0.6306730845115517,False
+122,Why was my card payment declined?,declined_card_payment,1,1,3,0,0,1,declined_card_payment,2,0.6600362071290341,False
+166,I have a transfer that's pending and wanted to know how long it is going to take to process?,pending_transfer,2,6,1,4,4,1,pending_card_payment,2,0.6854769584617367,True
+10,Why did I have to pay extra because I paid with card?,card_payment_fee_charged,5,0,3,1,1,1,card_payment_fee_charged,2,0.7541931201055021,False
+173,I'm trying to transfer money to another country. It's just pending and not sending. My account details are correct. Please help me.,pending_transfer,1,3,3,6,8,1,failed_transfer,2,0.7792682568677173,True
+227,My attempted transfer failed.,failed_transfer,0,0,1,0,3,0,failed_transfer,2,0.7889811795089877,False
+21,"Can I check somewhere if there will be a fee on my payment or not? Seems you are charging in some cases, what's the pattern there?",card_payment_fee_charged,7,2,3,3,5,2,card_payment_fee_charged,2,0.8057363347005,False
+60,Why is a payment showing up on my card as pending?,pending_card_payment,2,5,3,1,0,0,pending_card_payment,2,0.8178085300478075,False
+152,Why has my card payment been declined?,declined_card_payment,0,2,4,0,0,1,declined_card_payment,2,0.8643302439542339,False
+157,"I tried using my card and it kept getting declined, Why?",declined_card_payment,2,1,4,0,2,2,declined_card_payment,2,0.8820492579788339,False
+131,My new card keeps getting declined. I was very excited to use it for the first time today. Why is this doing this?,declined_card_payment,3,2,6,2,4,4,declined_card_payment,2,0.929249613369855,False
+56,What is a pending payment?,pending_card_payment,1,3,0,0,1,0,pending_card_payment,2,0.9372370151230154,False
+187,Someone transferred money to me and it doesn't show,pending_transfer,0,2,0,2,4,0,failed_transfer,2,0.959084633491481,True
+65,My payment still hasn't processed!,pending_card_payment,0,3,1,1,1,0,pending_card_payment,2,0.9648317536352776,False
+89,Why did my transfer decline,declined_transfer,0,0,3,0,1,1,declined_card_payment,2,0.9719346176018671,True
+4,"Why do I get charged additional fees on some payments, but not others?",card_payment_fee_charged,6,0,2,0,3,1,card_payment_fee_charged,3,0.011195675221437495,False
+154,My card payment did not complete.,declined_card_payment,0,1,4,0,1,0,declined_card_payment,3,0.01190579815604531,False
+140,I don't know why my payment didn't work.,declined_card_payment,2,1,5,0,1,0,declined_card_payment,3,0.094982126762157,False
+234,Says my transfer can't be completed?,failed_transfer,0,1,1,1,4,0,failed_transfer,3,0.17237410230332773,False
+19,Why would I be charged a fee for card payment?,card_payment_fee_charged,5,1,2,0,1,1,card_payment_fee_charged,3,0.22619986054558905,False
+75,I had a payment that I made and it's been some amount of time and would like to know when it's suppose to go though.,pending_card_payment,3,7,2,1,4,2,pending_card_payment,3,0.34786854705211234,False
+32,What fees apply when using a card?,card_payment_fee_charged,4,0,1,0,1,0,card_payment_fee_charged,3,0.4062537394174853,False
+46,Please help me to know the status of my card payment as its pending since a while.,pending_card_payment,1,7,3,1,4,1,pending_card_payment,3,0.5309861730838132,False
+138,Something is wrong with my payment account since it has been declined,declined_card_payment,1,5,2,1,1,2,pending_card_payment,3,0.5392165648774795,True
+82,I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.,declined_transfer,3,1,2,2,1,6,declined_transfer,3,0.6099365817570451,False
+199,How long does it take for a money transfer to show?,pending_transfer,2,2,0,5,2,0,pending_transfer,3,0.6618453661031974,False
+147,Please explain why my card was declined?,declined_card_payment,1,0,4,0,1,1,declined_card_payment,3,0.6975286340818239,False
+135,I'm really stuck. I don't know why but my card payment has not gone through.,declined_card_payment,2,4,7,0,3,0,declined_card_payment,3,0.716945299483617,False
+116,My card is being declined online. Could you tell me what might be broken or wrong with the account?,declined_transfer,3,1,3,2,6,2,failed_transfer,3,0.7272428081120794,True
+25,How do I avoid getting charged a fee on my card?,card_payment_fee_charged,5,0,2,1,1,1,card_payment_fee_charged,3,0.7481870363004318,False
+143,My card was not accepted.,declined_card_payment,1,0,4,0,0,0,declined_card_payment,3,0.7896642377184254,False
+148,"Hello, I am facing the issue with my new card as payments are declining again and again. Please help me in this issue.",declined_card_payment,4,1,4,1,7,3,failed_transfer,3,0.9855443032179015,True
+229,"Please help me as i am continuously facing the issue in transferring money to my friends, as all my transactions are getting failed.",failed_transfer,3,1,2,2,7,3,failed_transfer,4,0.10216557837280127,False
+222,I tried to make a transfer but it failed,failed_transfer,2,1,0,0,6,0,failed_transfer,4,0.13352543849529008,False
+141,My card payment did not work.,declined_card_payment,0,1,5,0,0,0,declined_card_payment,4,0.15291437106831007,False
+50,I made this payment days ago so why hasn't it gone through yet?,pending_card_payment,1,7,1,3,2,0,pending_card_payment,4,0.1757168791262509,False
+235,can you tell me why my transfer failed?,failed_transfer,0,0,2,0,6,0,failed_transfer,4,0.1867869015612288,False
+37,I was charged a fee for a card payment. Why?,card_payment_fee_charged,6,1,2,0,0,0,card_payment_fee_charged,4,0.2723031335581395,False
+90,The card got declined twice when I tried to use it to buy something online yesterday.,declined_transfer,2,1,2,1,2,6,declined_transfer,4,0.3596073068100616,False
+155,My card didn't work in one of the shops.,declined_card_payment,0,1,5,1,1,1,declined_card_payment,4,0.3911284915900256,False
+38,Why was a charged a fee for using the card?,card_payment_fee_charged,6,0,2,1,0,0,card_payment_fee_charged,4,0.45950538181756795,False
+81,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,declined_transfer,5,3,3,0,9,2,failed_transfer,4,0.6578420772460707,True
+189,I made a transfer 12 hours ago. Why is it still listed as pending?,pending_transfer,2,6,1,1,1,0,pending_card_payment,4,0.6662149574431254,True
+133,I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?,declined_card_payment,2,2,4,3,8,0,failed_transfer,4,0.6895389441373415,True
+73,I bought some things this morning but the payment shows that it is pending,pending_card_payment,1,7,0,3,3,0,pending_card_payment,4,0.7939949250445448,False
+26,Is there a fee when you pay with your card?,card_payment_fee_charged,6,1,1,0,2,0,card_payment_fee_charged,4,0.8876373176490437,False
+61,I made a purchase and it says it's pending. What does that mean?,pending_card_payment,2,7,0,1,3,0,pending_card_payment,4,0.8987853661188053,False
+20,Will I always be charged a fee for using my card?,card_payment_fee_charged,6,0,2,1,1,0,card_payment_fee_charged,4,0.991967952479152,False
+14,When would my card be charged an extra fee for a transaction?,card_payment_fee_charged,7,0,2,1,1,1,card_payment_fee_charged,5,0.07745958885589077,False
+5,I used my card for a purchase and was charged a fee,card_payment_fee_charged,7,0,2,0,2,0,card_payment_fee_charged,5,0.11201526290447383,False
+193,Transferring money in 2018 to another country shouldn't take this long. My transfer has been pending for too long. I verified my account details are correct.,pending_transfer,3,2,3,9,4,1,pending_transfer,5,0.11242854127388524,False
+137,Do you know why my card payment did not work?,declined_card_payment,0,1,7,0,2,0,declined_card_payment,5,0.12700117032372293,False
+48,What does it mean by pending payment?,pending_card_payment,0,6,0,0,1,0,pending_card_payment,5,0.20953808341154756,False
+181,"I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?",pending_transfer,2,6,0,11,3,2,pending_transfer,5,0.3732977164556268,False
+85,Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,declined_transfer,3,4,6,3,7,12,declined_transfer,5,0.4569204876671268,False
+144,I have no idea why my card payment did not work.,declined_card_payment,1,1,6,1,1,1,declined_card_payment,5,0.608420877779766,False
+27,I have been charged with a fee for paying with my card.,card_payment_fee_charged,7,1,2,1,0,0,card_payment_fee_charged,5,0.8036576546666815,False
+146,"My card was rejected at the store for some reason, can you look into this for me?",declined_card_payment,2,0,4,1,9,0,failed_transfer,5,0.837610115956303,True
+28,For the first time I got a fee on my account. How do I know when you charge these fees?,card_payment_fee_charged,9,0,2,4,3,1,card_payment_fee_charged,5,0.9112064631332993,False
+217,My transfer keeps failing and I just want to transfer the money can you please make it work?,failed_transfer,1,1,3,2,9,0,failed_transfer,6,0.025108138998414242,False
+34,Why was I charged a fee when I paid with card?,card_payment_fee_charged,8,0,2,0,0,0,card_payment_fee_charged,6,0.055248321823719526,False
+115,I tried to buy something online yesterday but it wouldn't stop saying declined. Tried again today but same thing happened. What's Broken?,declined_transfer,1,2,0,0,5,11,declined_transfer,6,0.09349820831418287,False
+9,Why was I charged an extra fee when paying with my card?,card_payment_fee_charged,9,0,3,0,0,0,card_payment_fee_charged,6,0.20444672651307016,False
+1,I was charged a fee after using my card and I shouldn't have been.,card_payment_fee_charged,8,1,2,1,2,0,card_payment_fee_charged,6,0.23614976462839687,False
+95,"You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.",declined_transfer,2,4,5,3,5,11,declined_transfer,6,0.29431890839631125,False
+108,"I tried to make a transfer, but it was declined. Can you tell me why?",declined_transfer,3,1,1,0,9,1,failed_transfer,6,0.32080160874468855,True
+23,I paid with card and I think there was a fee applied.,card_payment_fee_charged,8,0,1,0,2,0,card_payment_fee_charged,6,0.49005338169455337,False
+17,I have been charged a fee for paying with card,card_payment_fee_charged,7,1,1,1,0,0,card_payment_fee_charged,6,0.6174455484304432,False
+29,Someone needs to make me aware when there are extra charges for payments. I happened to be looking at the app earlier and noticed a charge associated to a payment that was extra that no one made me aware of before at all.,card_payment_fee_charged,13,4,1,1,7,4,card_payment_fee_charged,6,0.8223673532640502,False
+203,"Fix your system. I can't make transfers, I've tried like 5 times already.",failed_transfer,1,2,0,0,9,1,failed_transfer,7,0.08772701042303332,False
+31,Why was I charged an extra fee when using a card?,card_payment_fee_charged,9,0,2,0,0,0,card_payment_fee_charged,7,0.1848725973168488,False
+0,I payed with a card and was charged an extra fee,card_payment_fee_charged,8,0,1,0,1,0,card_payment_fee_charged,7,0.26895893009218486,False
+47,"I recently made a payment, and it is showing up in my account as ""pending"". What does that mean?",pending_card_payment,2,10,2,3,2,0,pending_card_payment,7,0.40397056297711387,False
+114,I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?,declined_transfer,1,2,1,0,4,11,declined_transfer,7,0.44990062508989004,False
+118,"I was attempting to purchase a golf club off eBay yesterday, but my credit card was declined. I tried multiple times, and again this morning. Can you check into my card please?",declined_transfer,4,1,3,0,11,4,failed_transfer,7,0.6259374065218445,True
+230,"I am trying to make a transfer and am unsuccessful, can you please tell me why?",failed_transfer,3,0,1,0,10,0,failed_transfer,7,0.7647604418337406,False
+221,Is the system down? I've been trying to do a transfer and have failed?,failed_transfer,2,2,0,2,9,0,failed_transfer,7,0.9819597182137326,False
+232,"I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!",failed_transfer,4,4,1,0,12,2,failed_transfer,8,0.30622083586881677,False
+2,Is there a reason I was charged a fee for using my card as payment? I've never had an extra fee before.,card_payment_fee_charged,11,3,3,0,2,0,card_payment_fee_charged,8,0.5983957073721774,False
+228,"I can not seem to make a successful transfer, can you tell me what I'm doing wrong?",failed_transfer,2,1,1,0,10,1,failed_transfer,8,0.9233753774849052,False
+207,Can you help me figure out what's happening? I'm trying to transfer money to a friend but it keeps getting returned. I'm not sure what i'm doing wrong.,failed_transfer,2,2,1,3,14,2,failed_transfer,11,0.7677399384009141,False
+218,"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",failed_transfer,2,2,0,2,14,3,failed_transfer,11,0.780965947981268,False
+8,I would appreciate that someone let me know when there is an extra charge for payments. I was checking the app earlier and saying a charge on one of my payments that was additional that no one made me aware of before.,card_payment_fee_charged,15,4,2,1,4,3,card_payment_fee_charged,11,0.8277159508434127,False
+201,Please help me make a transfer. I keep receiving an error and I'm trying to make the initial mortgage payment for a flat I'm buying. What is the deal here?,failed_transfer,4,2,0,1,15,1,failed_transfer,11,0.8658234800235799,False
+226,"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",failed_transfer,5,1,1,2,17,4,failed_transfer,12,0.3869177779489229,False
+237,I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?,failed_transfer,2,2,2,2,19,0,failed_transfer,17,0.24161350708929286,False

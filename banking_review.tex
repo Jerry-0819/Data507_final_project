@@ -1,0 +1,69 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx,url}
+\title{Which Banking Messages Should a Person Review?}
+\begin{document}
+\maketitle
+\begin{abstract}
+A banking support team can inspect one in ten automatically routed messages. Can it find more mistakes by reviewing the closest votes first? A word-voting classifier learned from 917 BANKING77 messages correctly routed 145 of 240 held-out messages (60.4\%). Reviewing the first 24 found 13 of 95 errors (13.7\%), compared with 9.5 expected under random review. All 24 came from a group of 50 tied predictions. The vote gap identified an error-rich group, but the order within that group determined which mistakes a reviewer would see.
+\end{abstract}
+\section{Introduction}
+A transfer and a card payment can both be pending. A customer asking how long either will take may use almost the same words, so that the two requests belong to different support queues. This study asks how often can we use the words in a banking message to choose the correct category and how many mistakes can a team find by reading only 10\% of the messages.
+
+Casanueva et al. introduced BANKING77 to study fine distinctions among banking intents and evaluated pretrained sentence encoders for intent detection \cite{cas}. Ying and Thomas subsequently identified potential label errors in the corpus \cite{ying}. An observed routing error here therefore means disagreement with the recorded label. Resolving an actual customer's request would require a separate judgment.
+
+Recent work addresses confusion at different stages. Zhang et al. generate training examples using explicit differences between potentially ambiguous intents and refine those examples with feedback \cite{zhang}. Chen and Wang use a small model to propose candidate intents and a larger language model to refine predictions in few-shot settings \cite{chen}. Here the second decision is which messages a person should read. A word rule makes it possible to trace both a prediction and its place in the queue to the words that cast votes.
+
+\section{Method}
+\subsection{Data and task}
+The input is a banking query, and the output is one of six issue labels and a priority score. The analysis used the original training and test splits from PolyAI's BANKING77 release on Hugging Face \cite{hf}. Filtering by label yielded 148 pending, 137 failed, and 133 declined transfer messages in training. Card payments contributed 159 pending, 153 declined, and 187 fee messages. Each test class contained 40 messages. The classifier assumes every incoming request belongs to one of these queues.
+
+\subsection{Learning the word votes}
+I used Python to lowercases each message and extract the sequences of letters and digits, treating punctuation as a separator. Each distinct word counts once per message. The rule keeps words occurring in at least five training messages across the six classes. Each retained word votes for the unique category maximizing number of training messages in category $c$ that contain word $w$ / total number of training messages in category $c$. Dividing by class size accounts for differences in training counts. A tie at the maximum gives no vote.
+
+All 284 eligible words had a unique winner. For example, 11 of 148 pending-transfer messages contained the word "waiting", the highest fraction among the six classes. On a new query, the classifier gives one point to the winning class of each distinct eligible word. It predicts the class with the most points, breaking ties by the largest training count among the tied classes. With zero votes, the largest class wins.
+
+\subsection{Selecting messages for review}
+The priority score is the highest vote in total minus the second highest. The queue sorts scores in ascending order. A seeded NumPy draw (507) orders messages with equal scores. Training determines all word and class decisions. The queue uses only votes and random tie draws. Test labels enter afterward for evaluation.
+
+For a budget of $k$ reviews, let $F_k$ be the number of mistakes among the first $k$ messages, $E$ to be the total mistakes, and $N$ to be the test size. Error recall is $F_k/E$, the fraction of all mistakes found. Review precision is $F_k/k$, the fraction of reviewed messages that contain mistakes. Under uniform random review without replacement, each error has inclusion probability $k/N$, so the expected count is $kE/N$. A separate baseline always predicts the largest training class.
+
+\section{Results}
+The classifier correctly routed 145 of 240 messages (60.4\%). Always predicting a card payment fee correctly routed 40 of 240 (16.7\%). Performance varied sharply by issue. The classifier recognized 38 of 40 fee messages and only 8 of 40 declined transfers (Fig.~\ref{conf}). Of the remaining 32 declined transfers, 15 were routed as failed transfers. The rule preserved the transaction type in those cases but lost the distinction between failure and decline.
+
+\begin{table}[t]\caption{Errors found at three review budgets}\label{budget}\centering
+\begin{tabular}{rrrrrr}\hline
+Budget & Read & Found & Random$^{a}$ & Recall & Precision\\\hline
+5\% & 12 & 8 & 4.75 & 8.4\% & 66.7\%\\
+10\% & 24 & 13 & 9.50 & 13.7\% & 54.2\%\\
+20\% & 48 & 31 & 19.00 & 32.6\% & 64.6\%\\\hline
+\multicolumn{6}{l}{\footnotesize $^{a}$Expected count under uniform random review.}
+\end{tabular}\end{table}
+\begin{figure}[t]\centering\includegraphics[width=0.85\columnwidth]{results/review.pdf}
+\caption{Fraction of the 95 errors found as the review budget grows. The dashed line gives the expectation under uniform random review.}\label{yield}\end{figure}
+
+\subsection{What one in ten reviews buys}
+At the primary 10\% budget, reviewers would identify 13 mistakes, or 1.37 times the random expectation (Table~\ref{budget}). The other 11 reviewed messages were correctly routed, and 82 errors remained outside the reviewed set. Expanding the queue from 24 to 48 reads found 18 additional mistakes in this ordering (Fig.~\ref{yield}).
+
+A zero gap occurred on 50 messages, of which 32 were errors. Every tested budget therefore stopped inside the same tied group. Averaged over all orders of that group, the expected count at 24 reads is $24(32/50)=15.36$. The seeded order found 13. At 12 and 48 reads the corresponding tie-averaged counts are 7.68 and 30.72. The improvement comes from identifying tied messages as a group. The vote gap offers no further guidance about which of those 50 to read first.
+
+\begin{figure}[t]\centering\includegraphics[width=0.91\columnwidth]{results/confusion.pdf}
+\caption{Counts for all test messages. Each row contains 40 messages. Diagonal entries count correct predictions. The largest two-way confusion involves pending transfers and pending card payments.}\label{conf}\end{figure}
+\subsection{Reading the most frequently confused pair}
+Counting both directions, pending transfer and pending card payment accounted for 19 of 95 errors. Fifteen transfers were routed to the card queue and four card payments to the transfer queue. The two words query "Pending transfer?" exposes the mechanism. The word "pending" voted for pending card payment, while the word "transfer" voted for failed transfer. The correct class received zero votes. Pending card payment won the one to one tie because its training count was 159 versus 137. Even an exact statement of the issue can defeat a rule that assigns each word independently.
+
+In the reverse direction, a customer explicitly mentioned a card payment and asked how long it would stay pending. The classifier chose pending transfer by one vote. A contrasting success was "There is an unauthorized fee" The fee class won three votes to one. Looking up the words qualifies that result. The word "fee" supplied one vote, while the word "there" and "an" supplied the others. A correct prediction can rely partly on incidental wording.
+
+\section{Conclusion}
+With 24 reviews available, the closest votes exposed 13 of 95 errors versus 9.5 expected at random. The team would still miss 82 errors. The clearest finding was the concentration of errors among ties (32/50), coupled with the inability to prioritize within them. A follow-up could learn votes for phrases such as "pending transfer" and evaluate whether they resolve this confusion on fresh held-out messages.
+
+The results apply to six known intents and a balanced test set. Production frequencies, requests outside these categories, and different costs of misrouting could change the value of review. The experiment used one split and counted each disagreement equally. It assumed a reviewer would recognize every disagreement and did not measure correction accuracy or handling time.
+\begin{thebibliography}{5}
+\bibitem{cas} I. Casanueva, T. Tem\v{c}inas, D. Gerz, M. Henderson, and I. Vuli\'c, \textquotedblleft Efficient intent detection with dual sentence encoders,\textquotedblright\ in \emph{Proc. 2nd Workshop on Natural Language Processing for Conversational AI}, 2020, pp. 38--45.
+\bibitem{ying} C. Ying and S. Thomas, \textquotedblleft Label errors in BANKING77,\textquotedblright\ in \emph{Proc. 3rd Workshop on Insights from Negative Results in NLP}, 2022, pp. 139--143.
+\bibitem{zhang} F. Zhang \emph{et al.}, \textquotedblleft Clear up confusion: Iterative differential generation for fine-grained intent detection with contrastive feedback,\textquotedblright\ in \emph{Proc. 31st Int. Conf. Computational Linguistics}, 2025, pp. 2207--2221.
+\bibitem{chen} P. Chen and B. Wang, \textquotedblleft On collaborating small and large models for few-shot intent detection,\textquotedblright\ in \emph{Findings of the Association for Computational Linguistics: EMNLP 2025}, 2025, pp. 13937--13953.
+\bibitem{hf} PolyAI, \textquotedblleft BANKING77,\textquotedblright\ Hugging Face Datasets. [Online]. Available: \url{https://huggingface.co/datasets/PolyAI/banking77}
+\end{thebibliography}
+\end{document}
